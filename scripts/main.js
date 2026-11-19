@@ -31,11 +31,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Modal logic
   const modal = document.getElementById("info-modal");
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      modal.style.display = "none";
+    }
+  });
   const closeBtn = document.querySelector(".close-modal");
 
   document.querySelectorAll(".card-button").forEach((btn) => {
     btn.addEventListener("click", () => {
       modal.style.display = "flex";
+      closeBtn.focus();
     });
   });
 
