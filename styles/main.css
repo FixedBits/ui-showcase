@@ -26,8 +26,8 @@
   --radius-md: 10px;
 
   /* Shadows */
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.14);
 }
 
 /* GLOBAL RESET & BASE STYLES */
@@ -120,7 +120,7 @@ body {
   margin: 0 auto;
   padding: var(--space-xl) var(--space-lg);
   border-radius: var(--radius-md);
-  background: #ffffff;
+  background: transparent;
 }
 
 /* Grid Structure */
@@ -145,7 +145,7 @@ body {
 
 .component-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
 }
 
 /* INFO CARD */
@@ -278,10 +278,6 @@ body {
 /* ANNOUNCEMENT CARD */
 .announcement-card {
   grid-column: span 2;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-  padding: 24px;
 }
 
 .announcement-card .card-title {
@@ -361,6 +357,11 @@ body {
 
 .modal-content button:hover {
   background: #555;
+}
+
+.modal-content button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
 }
 
 /* RESPONSIVE ADJUSTMENTS */
