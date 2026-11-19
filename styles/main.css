@@ -317,6 +317,10 @@ body {
   margin-top: var(--space-section);
 }
 
+.footer a {
+  color: var(--color-accent);
+}
+
 .footer-text {
   margin-top: var(--space-md);
   font-size: 1em;
