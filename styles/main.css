@@ -343,7 +343,7 @@ body {
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
   max-width: 400px;
-  text-align: center;
+  text-align: left;
 }
 .modal-content p {
   margin-top: 1rem;
