@@ -29,7 +29,7 @@ A clean, modern landing page that shows off front-end fundamentals: layout struc
 1. Click Explore Components to scroll to the card grid.
 2. Hover over a card to see its lift effect.
 3. Click View Details on the Info Card to open the modal.
-4. Close the modal with the Close button, by clicking outside it, or by pressing Escape.
+4. Close modal with the Close button, by clicking outside it, or by pressing Escape.
 
 ## Run Locally
 
